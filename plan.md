@@ -1,6 +1,5 @@
 # Plan: Kelvin Home Appliances support inbox take-home
 
-Time budget: about 60 minutes.
 
 **Status: built.** See [README.md](README.md) for how to run it and what was
 checked. Two things changed from this plan while building, both marked below:
@@ -228,21 +227,3 @@ auto-replying to a safety or legal email. All tests use a fake model.
   natural way to build this step later.
 - **Screen recording.** A short clip of `python run.py` and the review file.
 
-## 9. One thing I would change
-
-I can only judge the model on 24 emails. Before any automatic sending, I would
-collect about 200 real emails labelled by the team and measure how often the
-classifier is right, per category.
-
-## 10. Time budget
-
-Adding LangGraph and a model makes 60 minutes tight. If time runs short, cut
-the model-written wording first and keep the templates.
-
-| Minutes | Work |
-|---|---|
-| 0-10 | Read the data, confirm this plan |
-| 10-25 | Code parts: redact, ticket match, guards, templates |
-| 25-40 | Graph and model step with the no-key fallback |
-| 40-50 | Tests |
-| 50-60 | Client note, README, push to a public repository |
