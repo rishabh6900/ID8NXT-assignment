@@ -1,0 +1,7 @@
+# Secrets: the API key lives here and must never be committed
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
