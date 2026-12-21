@@ -144,15 +144,3 @@ Not built; this is the plan.
 - **Customer data.** Real customer email should go through a paid plan with data terms the client has agreed to, not a free-tier key.
 - **Review and trust.** The team approves or edits each draft. Log every edit. Report the edit rate per category each week. Turn on automatic sending one category at a time, starting with visit-date replies, only when drafts are going out unedited.
 
-## One thing I would change
-
-I can only judge this on 24 emails, and I wrote the rules while looking at
-them. Before any automatic sending I would collect about 200 real emails,
-have the team label them, and measure how often the classifier is right in
-each category. Without that, "it works" only means "it works on the sample".
-
-## How this was built
-
-Built with Claude Code, from a written plan ([plan.md](plan.md)). The plan
-changed as I went: from "no model" to "model for classification and wording
-only", then to Gemini as the model, because that was the API key I had.
