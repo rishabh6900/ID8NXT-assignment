@@ -13,7 +13,7 @@ automatically. Every reply is a draft that a person approves.
 
 - The note to the client: [CLIENT_NOTE.md](CLIENT_NOTE.md)
 - Output with Gemini: [output/llm/review.md](output/llm/review.md) and [output/llm/results.json](output/llm/results.json)
-- Output with no model: run `python run.py`, which writes `output/review.md` and `output/results.json`
+
 
 ## Run it
 
